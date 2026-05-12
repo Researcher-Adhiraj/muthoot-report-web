@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Muthoot Finance | Equity Research Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+
+    <!-- Header -->
+    <header class="bg-gold-600 p-8 text-white text-center bg-yellow-600">
+        <h1 class="text-4xl font-bold">Muthoot Finance Equity Research</h1>
+        <p class="mt-2">The Secular Bull Case for Gold-Backed NBFCs</p>
+    </header>
+
+    <main class="max-w-5xl mx-auto p-6">
+        <!-- Thesis Section -->
+        <section class="bg-white p-6 rounded-lg shadow-md mb-8">
+            <h2 class="text-2xl font-semibold mb-4 border-b pb-2">Research Thesis</h2>
+            <p>Rising gold prices act as a primary tailwind for Muthoot’s Assets Under Management (AUM). This project visualizes the correlation between historical gold trends and collateral safety margins.</p>
+        </section>
+
+        <!-- Charts Row -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+            <div class="bg-white p-4 rounded-lg shadow">
+                <h3 class="font-bold mb-4">Gold Price Trend (2024-2026)</h3>
+                <canvas id="goldChart"></canvas>
+            </div>
+            <div class="bg-white p-4 rounded-lg shadow">
+                <h3 class="font-bold mb-4">AUM vs. NIM Projections</h3>
+                <canvas id="aumChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Report Link -->
+        <div class="text-center">
+            <a href="https://docs.google.com/document/d/1mP21-pXjl0dTeZDbaEg5SRNVA_3IhyG8nQb8HY6FO8I/edit?usp=drive_link" target="_blank" class="bg-yellow-600 text-white px-6 py-3 rounded-full font-bold hover:bg-yellow-700 transition">
+                View Full PDF Report
+            </a>
+        </div>
+    </main>
+
+    <script>
+        // Gold Price Chart Logic
+        new Chart(document.getElementById('goldChart'), {
+            type: 'line',
+            data: {
+                labels: ['Jan 24', 'Jul 24', 'Jan 25', 'Jul 25', 'May 26'],
+                datasets: [{
+                    label: 'Gold Price (per 10g)',
+                    data: [62000, 68000, 72000, 74000, 75000], //
+                    borderColor: '#D4AF37',
+                    fill: false
+                }]
+            }
+        });
+
+        // AUM Projection Chart Logic
+        new Chart(document.getElementById('aumChart'), {
+            type: 'bar',
+            data: {
+                labels: ['FY24', 'FY25 (E)', 'FY26 (P)'],
+                datasets: [{
+                    label: 'AUM Growth (%)',
+                    data: [12.5, 14.0, 13.5], //
+                    backgroundColor: '#1e3a8a'
+                }]
+            }
+        });
+    </script>
+</body>
+</html>
