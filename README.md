@@ -31,6 +31,16 @@ b. Structure: Sell an ITM/ATM Call and Buy a higher OTM Call.
 
 c. Benefit: Limits the risk of a sudden upside rally while capitalizing on time decay (theta).
 
+# ⚠️ 2026 Risk Update: Market Correction
+
+As of May 2026, the report has been updated to include analysis of the "Gold Rout." 
+
+- **Peak Price:** ₹1,80,779 (Jan 30, 2026)
+
+- **Current Support:** ₹1,44,700
+
+- **Operational Risk:** The 15% decline highlights the risk of "LTV breaches," which could pressure Muthoot's asset quality if the correction continues.
+
 # 🚀 Web Integration
 
 The project is visualized using a dashboard built with:
