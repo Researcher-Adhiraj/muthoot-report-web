@@ -2,80 +2,96 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Muthoot Finance | Equity Research Dashboard</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body class="bg-gray-50 text-gray-900 font-sans">
 
-    <!-- Header -->
-    <header class="bg-gold-600 p-8 text-white text-center bg-yellow-600">
-        <h1 class="text-4xl font-bold">Muthoot Finance Equity Research</h1>
-        <p class="mt-2">The Secular Bull Case for Gold-Backed NBFCs</p>
+    <!-- Navigation/Header -->
+    <header class="bg-slate-900 p-8 text-white text-center border-b-4 border-yellow-500">
+        <h1 class="text-4xl font-bold uppercase tracking-tight">Muthoot Finance Ltd.</h1>
+        <p class="text-yellow-400 mt-2 font-medium">Equity Research & Macro Volatility Analysis (May 2026)</p>
     </header>
 
-    <main class="max-w-5xl mx-auto p-6">
-        <!-- Thesis Section -->
-        <section class="bg-white p-6 rounded-lg shadow-md mb-8">
-            <h2 class="text-2xl font-semibold mb-4 border-b pb-2">Research Thesis</h2>
-            <p>Rising gold prices act as a primary tailwind for Muthoot’s Assets Under Management (AUM). This project visualizes the correlation between historical gold trends and collateral safety margins.</p>
-        </section>
-
-        <!-- Risk & Volatility Section -->
-        <section class="bg-red-50 p-6 rounded-lg border-l-4 border-red-500 mb-8">
-            <h2 class="text-2xl font-semibold text-red-800 mb-4">2026 Market Correction Update</h2>
-            <p class="text-red-900">
-            While the long-term thesis remains intact, Q1 2026 saw a <strong>15% correction</strong> in gold prices from peak levels. 
-            This "safe-haven" decoupling was driven by dollar strength and high interest rates, leading to an 8% slide in Muthoot’s stock price during special budget sessions.
-            </p>
-            </section>
+    <main class="max-w-6xl mx-auto p-6">
         
-        <!-- Charts Row -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-            <div class="bg-white p-4 rounded-lg shadow">
-                <h3 class="font-bold mb-4">Gold Price Trend (2024-2026)</h3>
-                <canvas id="goldChart"></canvas>
+        <!-- Summary Stats -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+            <div class="bg-white p-6 rounded shadow border-t-4 border-blue-600">
+                <p class="text-gray-500 text-sm uppercase font-bold">Proj. AUM Growth</p>
+                <p class="text-3xl font-bold">13.5%</p>
             </div>
-            <div class="bg-white p-4 rounded-lg shadow">
-                <h3 class="font-bold mb-4">AUM vs. NIM Projections</h3>
-                <canvas id="aumChart"></canvas>
+            <div class="bg-white p-6 rounded shadow border-t-4 border-yellow-500">
+                <p class="text-gray-500 text-sm uppercase font-bold">Current Rating</p>
+                <p class="text-3xl font-bold text-orange-500">Neutral/Watch</p>
+            </div>
+            <div class="bg-white p-6 rounded shadow border-t-4 border-red-600">
+                <p class="text-gray-500 text-sm uppercase font-bold">Gold Correction</p>
+                <p class="text-3xl font-bold text-red-600">-15% <span class="text-sm font-normal text-gray-400">(Q1 '26)</span></p>
             </div>
         </div>
 
-        <!-- Report Link -->
-        <div class="text-center">
-            <a href="https://docs.google.com/document/d/1mP21-pXjl0dTeZDbaEg5SRNVA_3IhyG8nQb8HY6FO8I/edit?usp=drive_link" target="_blank" class="bg-yellow-600 text-white px-6 py-3 rounded-full font-bold hover:bg-yellow-700 transition">
-                View Full PDF Report
+        <!-- Two-Column Thesis Section -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+            <!-- Long Term Bull Case -->
+            <section class="bg-white p-6 rounded-lg shadow-md border-l-8 border-green-500">
+                <h2 class="text-2xl font-bold mb-4">The Bull Case: Historical Resilience</h2>
+                <p class="mb-4">Since the 1971 decoupling from the gold standard, gold has acted as a primary hedge against currency devaluation. For Muthoot Finance, this secular trend drives collateral appreciation and interest income security.</p>
+                <canvas id="longTermChart"></canvas>
+            </section>
+
+            <!-- Short Term Volatility Case -->
+            <section class="bg-white p-6 rounded-lg shadow-md border-l-8 border-red-500">
+                <h2 class="text-2xl font-bold mb-4">The Bear Case: 2026 Price Shock</h2>
+                <p class="mb-4">The recent 15% correction from January 2026 peaks poses immediate "Margin Call" risks. If prices drop below ₹1.40L, the LTV safety margin for recent loans could be compromised.</p>
+                <canvas id="volatilityChart"></canvas>
+            </section>
+        </div>
+
+        <!-- Full Report Access -->
+        <div class="bg-slate-800 text-white p-10 rounded-xl text-center shadow-2xl">
+            <h2 class="text-3xl font-bold mb-4">Deep Dive: Equity Research Report</h2>
+            <p class="mb-6 text-gray-300 max-w-2xl mx-auto">Access the full 10-page report including Nifty 50 Bear Spread strategies, financial statement analysis, and valuation multiples.</p>
+            <a href="YOUR_GOOGLE_DOC_LINK_HERE" target="_blank" class="inline-block bg-yellow-500 text-slate-900 px-10 py-4 rounded-full font-black text-lg hover:bg-yellow-400 transition-all transform hover:scale-105">
+                VIEW RESEARCH DOCUMENT [PDF]
             </a>
         </div>
     </main>
 
-   <script>
-        // Updated Gold Price Chart Logic reflecting the 2026 correction
-        new Chart(document.getElementById('goldChart'), {
+    <footer class="text-center py-10 text-gray-400 text-sm">
+        &copy; 2026 Financial Analysis Repo | Data Sources: X, Bloomberg, RBI Guidelines.
+    </footer>
+
+    <script>
+        // Chart 1: Long Term Resilience
+        new Chart(document.getElementById('longTermChart'), {
             type: 'line',
             data: {
-                labels: ['Jan 25', 'Jan 26 (Peak)', 'Feb 26 (Slide)', 'May 26 (Current)'],
+                labels: ['1971', '1990', '2010', '2024', '2026'],
                 datasets: [{
-                    label: 'Gold Price (₹ per 10g)',
-                    data: [72000, 180779, 138634, 144710], // Data reflecting the 2026 peak and crash
-                    borderColor: '#b91c1c', // Red to indicate volatility
-                    backgroundColor: 'rgba(185, 28, 28, 0.1)',
-                    fill: true,
-                    tension: 0.3
+                    label: 'Gold Price Index',
+                    data: [35, 400, 1100, 2200, 2500],
+                    borderColor: '#10b981',
+                    fill: false,
+                    tension: 0.4
                 }]
-           }
+            }
         });
-    
-        // AUM Projection Chart Logic
-        new Chart(document.getElementById('aumChart'), {
-            type: 'bar',
+
+        // Chart 2: 2026 Flash Crash
+        new Chart(document.getElementById('volatilityChart'), {
+            type: 'line',
             data: {
-                labels: ['FY24', 'FY25 (E)', 'FY26 (P)'],
+                labels: ['Jan 26', 'Feb 26', 'Mar 26', 'Apr 26', 'May 26'],
                 datasets: [{
-                    label: 'AUM Growth (%)',
-                    data: [12.5, 14.0, 13.5], //
-                    backgroundColor: '#1e3a8a'
+                    label: '₹ per 10g',
+                    data: [180779, 165000, 152000, 142000, 144710],
+                    borderColor: '#ef4444',
+                    backgroundColor: 'rgba(239, 68, 68, 0.1)',
+                    fill: true,
+                    tension: 0.1
                 }]
             }
         });
