@@ -50,21 +50,23 @@
         </div>
     </main>
 
-    <script>
-        // Gold Price Chart Logic
+   <script>
+        // Updated Gold Price Chart Logic reflecting the 2026 correction
         new Chart(document.getElementById('goldChart'), {
             type: 'line',
             data: {
-                labels: ['Jan 24', 'Jul 24', 'Jan 25', 'Jul 25', 'May 26'],
+                labels: ['Jan 25', 'Jan 26 (Peak)', 'Feb 26 (Slide)', 'May 26 (Current)'],
                 datasets: [{
-                    label: 'Gold Price (per 10g)',
-                    data: [62000, 68000, 72000, 74000, 75000], //
-                    borderColor: '#D4AF37',
-                    fill: false
+                    label: 'Gold Price (₹ per 10g)',
+                    data: [72000, 180779, 138634, 144710], // Data reflecting the 2026 peak and crash
+                    borderColor: '#b91c1c', // Red to indicate volatility
+                    backgroundColor: 'rgba(185, 28, 28, 0.1)',
+                    fill: true,
+                    tension: 0.3
                 }]
-            }
+           }
         });
-
+    
         // AUM Projection Chart Logic
         new Chart(document.getElementById('aumChart'), {
             type: 'bar',
