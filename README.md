@@ -1,68 +1,33 @@
-📊 Muthoot Finance: Equity Research & Options Analysis (May 2026)
-This repository hosts a data-driven equity research project focused on Muthoot Finance, India's leading gold-backed NBFC. The project combines macroeconomic analysis of gold price trends with tactical options strategies to hedge against market volatility.
+# 📊 Muthoot Finance: Equity Research Dashboard (2026)
 
-# 📝 Research Overview
-The core thesis explores how the secular bull trend in gold (resilient since the 1971 decoupling from the gold standard) acts as a mechanical tailwind for Muthoot’s Assets Under Management (AUM) and collateral security.  
+This repository contains a comprehensive equity research analysis of **Muthoot Finance Ltd.**, focusing on the impact of gold price volatility on India's largest gold NBFC.
 
-# Key Performance Indicators (FY26 Projections)
+## 📁 Repository Overview
+This project provides a live dashboard that synthesizes two conflicting macroeconomic signals observed in early 2026:
+1.  **Long-Term Bullish Resilience:** Gold's 50-year track record as an inflation hedge.
+2.  **Short-Term Correction Risk:** The Q1 2026 "Gold Rout" where prices corrected 15% from historical peaks[cite: 1].
 
-1. Projected AUM Growth: 13.5%  
+## 🧪 Key Financial Metrics (FY26 Projections)
+- **AUM Growth Target:** 13.5%[cite: 1].
+- **Net Interest Margin (NIM):** 10.5%[cite: 1].
+- **Gross NPA Stability:** 3.4%[cite: 1].
+- **Current Recommendation:** Neutral/Watch (due to volatility in collateral value)[cite: 1].
 
-2. Target Net Interest Margin (NIM): 10.5%  
+## 📉 Tactical Hedging: The Bear Spread Strategy
+To manage the risk of a wider market correction (Nifty 50), the report details a **Dual-Spread Strategy**:
+- **Bear Put Spread:** Provides downside protection against sector-wide weakness.
+- **Bear Call Spread:** Captures theta (time decay) and generates income during the current consolidation phase.
 
-3. Asset Quality (Gross NPA): 3.4%  
+## 🛠️ Technology Stack
+- **Frontend:** HTML5, Tailwind CSS.
+- **Visualizations:** Chart.js (Interactive line and bar charts).
+- **Deployment:** GitHub Pages.
 
-# 📉 Tactical Derivatives Strategy
-To account for potential short-term volatility in the Nifty 50 and the NBFC sector, this report includes a Dual-Spread Strategy designed to capture a 1000-point range:
+## 🚀 Deployment Instructions
+1.  **Fork/Clone** this repository.
+2.  Open `index.html` and replace `YOUR_GOOGLE_DOC_LINK_HERE` with your specific research document link[cite: 1].
+3.  Go to **Settings > Pages** and set the deployment source to the `main` branch.
+4.  Your dashboard will be live at `https://<your-username>.github.io/muthoot-report-web/`.
 
-# 1. Bear Put Spread
-
-a. Objective: Hedge against downward pressure in the financial sector.
-
-b. Structure: Buy an In-The-Money (ITM) Put and Sell an Out-Of-The-Money (OTM) Put.
-
-c. Benefit: Reduces the cost of the hedge while providing protection against a moderate correction.
-
-# 2. Bear Call Spread
-
-a. Objective: Generate premium income if the index remains stagnant or declines.
-
-b. Structure: Sell an ITM/ATM Call and Buy a higher OTM Call.
-
-c. Benefit: Limits the risk of a sudden upside rally while capitalizing on time decay (theta).
-
-# ⚠️ 2026 Risk Update: Market Correction
-
-As of May 2026, the report has been updated to include analysis of the "Gold Rout." 
-
-- **Peak Price:** ₹1,80,779 (Jan 30, 2026)
-
-- **Current Support:** ₹1,44,700
-
-- **Operational Risk:** The 15% decline highlights the risk of "LTV breaches," which could pressure Muthoot's asset quality if the correction continues.
-
-# 🚀 Web Integration
-
-The project is visualized using a dashboard built with:
-
-1. HTML5/Tailwind CSS: For a professional, responsive research layout.
-
-2. Chart.js: To visualize the correlation between gold prices and Muthoot’s revenue growth.  
-
-3. GitHub Pages: Automated deployment for instant access to the findings.
-
-# 📂 Repository Contents
-
-a. index.html: The interactive research dashboard.
-
-b. report/: Contains the full exported Google Doc/PDF Equity Report.  
-
-c. data/: JSON datasets for gold price history and Muthoot's financial metrics.
-
-# How to use this repository
-
-Clone the repo: git clone [https://github.com/Researcher-Adhiraj/muthoot-report-web.git](https://github.com/Researcher-Adhiraj/muthoot-report-web.git)
-
-**Edit index.html: Add your specific Google Doc link where indicated.**
-
-Deploy: Turn on GitHub Pages in the settings to share your analysis with the world.
+---
+*Disclaimer: This research is for educational purposes and reflects market analysis based on data current as of May 2026.*
